@@ -13,13 +13,13 @@ test.beforeEach('Before each',async({page})=>{
 
 });
 
-test.afterEach('Before each',async({page})=>{
+test.afterEach('After each',async({page})=>{
 
     await page.close()
 
 });
 
-test.afterAll('Before all',async({})=>{
+test.afterAll('After all',async({})=>{
 
     console.log('Execution completed')
 
