@@ -31,7 +31,7 @@ export default defineConfig({
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
-    workers: 1,
+    workers: 4,
     video:'on',
     screenshot:'only-on-failure',
     retries:1
