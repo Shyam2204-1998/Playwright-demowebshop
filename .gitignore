@@ -1,0 +1,13 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+npx playwright install
+if exist "allure-results" rmdir /s /q "allure-results"
+if exist "allure-results" exit /b 1
+npm i -D @playwright/test allure-playwright
+npm install -D allure-commandline --save-dev

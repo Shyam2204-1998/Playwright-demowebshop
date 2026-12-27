@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","16503","guest@regression","chromium","2026-12-27","passed","2026-12-27","","orderE2E.spec.js","",""
+"","10250","Empty Credentials","chromium","2026-12-27","passed","2026-12-27","","loginvalidation.spec.js","",""
+"","9961","Invalid Login","chromium","2026-12-27","passed","2026-12-27","","loginvalidation.spec.js","",""
+"","10819","Valid Login","chromium","2026-12-27","passed","2026-12-27","","loginvalidation.spec.js","",""
+"","16585","register@regression","chromium","2026-12-27","passed","2026-12-27","","orderE2E.spec.js","",""

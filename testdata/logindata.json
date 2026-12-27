@@ -1,0 +1,20 @@
+[
+  {
+    "testCase": "Valid Login",
+    "email": "abcqa@xyz.com",
+    "password": "Test@123",
+    "expectedResult": "success"
+  },
+  {
+    "testCase": "Invalid Login",
+    "email": "abcqa@xyz.com",
+    "password": "Abcde",
+    "expectedResult": "failure"
+  },
+  {
+    "testCase": "Empty Credentials",
+    "email": "",
+    "password": "",
+    "expectedResult": "empty credentials"
+  }
+]
